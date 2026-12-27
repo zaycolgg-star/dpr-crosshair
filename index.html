@@ -460,14 +460,14 @@
     <!-- CARD DESCARGA -->
     <div class="card-wrap reveal d4">
       <div class="card" id="tiltCard">
-        <div class="version">VERSIÓN 1.2.0</div>
+        <div class="version">VERSIÓN 1.2.1</div>
         <h2>DESCARGA AHORA</h2>
         <p class="card-sub">Instalador oficial para Windows 10 / 11</p>
-        <a class="btn-download" href="https://github.com/zaycolgg-star/dcn-crosshair/releases/download/v1.2.0/DPR-CROSSHAIR-Setup-1.2.0.exe" id="downloadBtn">
+        <a class="btn-download" href="https://github.com/zaycolgg-star/dpr-crosshair/releases/download/v1.2.1/DPR-CROSSHAIR-Setup-1.2.1.exe" id="downloadBtn">
           <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
           DESCARGAR GRATIS
         </a>
-        <p class="file-info">DPR-CROSSHAIR-Setup-1.2.0.exe · ~80 MB · Windows 10/11 (64 bits)</p>
+        <p class="file-info">DPR-CROSSHAIR-Setup-1.2.1.exe · ~80 MB · Windows 10/11 (64 bits)</p>
 
         <div class="features">
           <div class="feat"><span class="feat-icon">◎</span><b><span class="dot">+</span> 1300+ MIRAS</b>Círculos, cruces, puntos y formas únicas generadas proceduralmente</div>
@@ -570,7 +570,7 @@
     // ===== AUTO-UPDATE DEL LINK DE DESCARGA =====
     // Busca la última release en GitHub y apunta el botón a ella automáticamente
     (function autoUpdateDownload() {
-      const API = 'https://api.github.com/repos/zaycolgg-star/dcn-crosshair/releases/latest';
+      const API = 'https://api.github.com/repos/zaycolgg-star/dpr-crosshair/releases/latest';
       fetch(API)
         .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
         .then((rel) => {
